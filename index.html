@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>京都ホワイト歯科クリニック｜駅近・完全個室・土曜診療の歯科</title>
+<meta name="description" content="京都市の駅チカ歯科クリニック。完全個室・痛みに配慮した診療・土曜診療対応。一般歯科から審美・矯正・インプラントまで、お口の健康をトータルでサポートします。">
+<meta property="og:title" content="京都ホワイト歯科クリニック">
+<meta property="og:description" content="Your Smile, Our Pride. 歯医者を、もっと身近に。もっと安心に。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --bg: #ffffff;
+  --bg-2: #eaf4fb;
+  --bg-3: #d5e7f3;
+  --ink: #1a2c3a;
+  --ink-2: #355063;
+  --sub: #6b7d8d;
+  --line: #dde7ee;
+  --main: #1a3557;          /* ネイビー */
+  --main-dark: #0f2540;
+  --main-light: #3d6594;
+  --accent: #3d9b8a;         /* ティールグリーン */
+  --accent-dark: #2a7a6c;
+  --gold: #c8a95a;           /* ゴールド（自費診療プレミアム） */
+  --card: #ffffff;
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 22px;
+  --shadow-sm: 0 4px 14px rgba(26,53,87,0.05);
+  --shadow-md: 0 14px 36px rgba(26,53,87,0.08);
+  --shadow-lg: 0 28px 60px rgba(26,53,87,0.12);
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Noto Sans JP', sans-serif;
+  background: var(--bg); color: var(--ink); line-height: 1.85;
+  font-size: 16px; -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s ease, transform .8s ease; }
+.reveal.in { opacity: 1; transform: translateY(0); }
+
+/* ─── HEADER ───────────────────────────── */
+.top-bar {
+  background: var(--main-dark); color: #fff;
+  padding: 8px 24px; text-align: center;
+  font-size: 13px; letter-spacing: 0.05em;
+}
+.top-bar strong { color: var(--gold); margin-left: 8px; font-size: 15px; font-weight: 700; }
+.top-bar small { opacity: 0.85; margin-left: 10px; font-size: 11px; }
+
+header {
+  position: sticky; top: 0;
+  background: rgba(255,255,255,0.97); backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+  z-index: 100; padding: 14px 0;
+}
+.nav {
+  max-width: 1200px; margin: 0 auto; padding: 0 28px;
+  display: flex; justify-content: space-between; align-items: center; gap: 24px;
+}
+.logo { display: flex; align-items: center; gap: 12px; }
+.logo-mark {
+  width: 46px; height: 46px; flex-shrink: 0;
+  background: linear-gradient(135deg, var(--main) 0%, var(--main-light) 100%);
+  color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Noto Serif JP', serif; font-size: 22px;
+  font-weight: 700; border-radius: var(--r-sm);
+}
+.logo-text { font-family: 'Noto Serif JP', serif; }
+.logo-text .name { font-size: 17px; font-weight: 700; letter-spacing: 0.04em; line-height: 1.3; color: var(--main); }
+.logo-text .sub { font-size: 10px; color: var(--sub); letter-spacing: 0.2em; margin-top: 2px; }
+
+.nav ul { display: flex; gap: 24px; list-style: none; align-items: center; }
+.nav ul a {
+  font-size: 13px; font-weight: 500; letter-spacing: 0.05em;
+  color: var(--ink-2); transition: color .2s;
+}
+.nav ul a:hover { color: var(--main); }
+.nav-cta { display: flex; gap: 10px; align-items: center; }
+.btn-tel-sm {
+  display: flex; align-items: center; gap: 6px;
+  padding: 10px 18px; background: var(--bg-2);
+  color: var(--main); font-weight: 700; font-size: 14px;
+  border-radius: var(--r-sm);
+}
+.btn-contact-sm {
+  padding: 12px 22px; background: var(--main); color: #fff;
+  font-weight: 700; font-size: 13px; letter-spacing: 0.1em;
+  border-radius: var(--r-sm); transition: background .2s;
+}
+.btn-contact-sm:hover { background: var(--main-dark); }
+.nav-toggle { display: none; background: none; border: none; font-size: 28px; cursor: pointer; color: var(--ink); }
+
+/* ─── HERO ──────────────────────────────── */
+.hero {
+  position: relative; padding: 80px 24px 100px;
+  background:
+    linear-gradient(135deg, rgba(255,255,255,0.92) 0%, rgba(234,244,251,0.85) 100%),
+    url('https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=1800&q=85') center/cover;
+  min-height: 78vh;
+  display: flex; align-items: center;
+}
+.hero-grid {
+  max-width: 1200px; margin: 0 auto;
+  display: grid; grid-template-columns: 1.2fr 1fr; gap: 60px;
+  align-items: center;
+}
+.hero-eyebrow {
+  display: inline-block; padding: 8px 18px;
+  background: var(--main); color: #fff;
+  font-size: 12px; letter-spacing: 0.2em; font-weight: 700;
+  margin-bottom: 28px; border-radius: var(--r-sm);
+}
+.hero-en {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(20px, 2.6vw, 26px);
+  letter-spacing: 0.08em; color: var(--accent); font-weight: 500;
+  margin-bottom: 14px;
+}
+.hero h1 {
+  font-family: 'Noto Serif JP', serif;
+  font-size: clamp(28px, 4.5vw, 48px);
+  font-weight: 700; letter-spacing: 0.04em; line-height: 1.5;
+  margin-bottom: 28px; color: var(--main);
+}
+.hero h1 .accent { color: var(--accent); }
+.hero-lead {
+  font-size: clamp(14px, 1.5vw, 17px); color: var(--ink-2);
+  margin-bottom: 36px; line-height: 2;
+}
+.hero-points {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px;
+  margin-bottom: 40px;
+}
+.hero-point {
+  background: #fff; padding: 16px 8px; text-align: center;
+  border: 1px solid var(--line); border-radius: var(--r-sm);
+}
+.hero-point .icon {
+  width: 36px; height: 36px; margin: 0 auto 8px;
+  background: var(--bg-2); color: var(--main);
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 14px;
+}
+.hero-point .label { font-size: 11px; color: var(--ink-2); font-weight: 700; letter-spacing: 0.05em; }
+.hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 18px 36px; background: var(--main); color: #fff;
+  font-weight: 700; font-size: 15px; letter-spacing: 0.1em;
+  border: none; cursor: pointer; transition: background .25s;
+  border-radius: var(--r-sm);
+}
+.btn-primary:hover { background: var(--main-dark); }
+.btn-tel {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 16px 28px; background: #fff; color: var(--main);
+  font-weight: 700; font-size: 15px;
+  border: 2px solid var(--main); border-radius: var(--r-sm); transition: all .25s;
+}
+.btn-tel:hover { background: var(--main); color: #fff; }
+
+.hero-visual { position: relative; }
+.hero-visual-card {
+  background: #fff; padding: 36px 32px;
+  border-radius: var(--r-md);
+  box-shadow: var(--shadow-md);
+  border-top: 4px solid var(--accent);
+}
+.hero-visual-tag {
+  display: inline-block; padding: 6px 14px;
+  background: var(--bg-2); color: var(--main);
+  font-size: 11px; letter-spacing: 0.2em; font-weight: 700;
+  margin-bottom: 14px; border-radius: var(--r-sm);
+}
+.hero-visual-card h3 {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 22px; font-weight: 700; margin-bottom: 18px;
+  line-height: 1.6; color: var(--main);
+}
+.hero-visual-list { list-style: none; }
+.hero-visual-list li {
+  padding: 12px 0 12px 32px; position: relative;
+  font-size: 14px; border-bottom: 1px dotted var(--line);
+  color: var(--ink-2);
+}
+.hero-visual-list li:last-child { border-bottom: none; }
+.hero-visual-list li::before {
+  content: '✓'; position: absolute; left: 4px; top: 12px;
+  color: #fff; background: var(--accent);
+  width: 20px; height: 20px; border-radius: 50%;
+  text-align: center; line-height: 20px; font-size: 12px; font-weight: 700;
+}
+
+/* ─── COMMON ───────────────────────────── */
+section { padding: 110px 24px; }
+.container { max-width: 1200px; margin: 0 auto; }
+.container-narrow { max-width: 900px; margin: 0 auto; }
+.section-head { text-align: center; margin-bottom: 70px; }
+.section-head .en {
+  font-family: 'Cormorant Garamond', serif; font-size: 14px;
+  letter-spacing: 0.5em; color: var(--accent); margin-bottom: 14px;
+  font-weight: 500;
+}
+.section-head h2 {
+  font-family: 'Noto Serif JP', serif;
+  font-size: clamp(26px, 3.5vw, 36px); font-weight: 700;
+  letter-spacing: 0.06em; line-height: 1.55; color: var(--main);
+}
+.section-head h2 .accent { color: var(--accent); }
+.section-head h2::after {
+  content: ''; display: block;
+  width: 50px; height: 3px; background: var(--accent);
+  margin: 24px auto 0; border-radius: 3px;
+}
+.section-head .lead {
+  max-width: 640px; margin: 24px auto 0; font-size: 15px;
+  color: var(--sub); line-height: 2;
+}
+
+/* ─── CONCERN ───────────────────────────── */
+.concern { background: var(--bg-2); }
+.concern-grid {
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px;
+  max-width: 1200px; margin: 0 auto;
+}
+.concern-card {
+  background: #fff; padding: 30px 22px; text-align: center;
+  border-radius: var(--r-md); transition: transform .25s, box-shadow .25s;
+  border-top: 3px solid var(--accent);
+}
+.concern-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+.concern-icon {
+  width: 58px; height: 58px; margin: 0 auto 16px;
+  background: var(--bg-2); color: var(--main);
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-size: 22px; font-weight: 700;
+}
+.concern-card h4 {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 14px; font-weight: 700; margin-bottom: 10px;
+  color: var(--main); letter-spacing: 0.03em; line-height: 1.6;
+}
+.concern-card p { font-size: 12px; color: var(--sub); line-height: 1.8; }
+.concern-tail {
+  text-align: center; margin-top: 44px;
+  font-family: 'Noto Serif JP', serif;
+  font-size: clamp(18px, 2.2vw, 24px);
+  color: var(--main); font-weight: 700; letter-spacing: 0.08em;
+}
+.concern-tail .accent { color: var(--accent); }
+
+/* ─── WHY ───────────────────────────────── */
+.why { background: var(--bg); }
+.why-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;
+}
+.why-card {
+  background: #fff; padding: 40px 28px; text-align: center;
+  border-radius: var(--r-md); position: relative;
+  border: 1px solid var(--line);
+  transition: transform .3s, box-shadow .3s, border-color .3s;
+}
+.why-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--accent);
+}
+.why-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 13px; letter-spacing: 0.3em; color: var(--accent);
+  margin-bottom: 12px; font-weight: 600;
+}
+.why-icon {
+  width: 80px; height: 80px; margin: 0 auto 24px;
+  background: linear-gradient(135deg, var(--bg-2) 0%, var(--bg-3) 100%);
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-family: 'Noto Serif JP', serif; font-size: 28px;
+  font-weight: 700; color: var(--main);
+}
+.why-card h3 {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 17px; font-weight: 700; margin-bottom: 16px;
+  color: var(--main); letter-spacing: 0.04em; line-height: 1.55;
+}
+.why-card p { font-size: 13px; color: var(--sub); line-height: 1.95; }
+
+/* ─── ABOUT ─────────────────────────────── */
+.about { background: var(--bg-2); }
+.about-grid {
+  display: grid; grid-template-columns: 380px 1fr; gap: 70px;
+  align-items: center;
+}
+.about-img-wrap { position: relative; }
+.about-img-wrap::before {
+  content: ''; position: absolute;
+  top: -16px; left: -16px; right: 16px; bottom: 16px;
+  background: var(--accent); border-radius: var(--r-md);
+}
+.about-img {
+  position: relative; aspect-ratio: 4/5; overflow: hidden;
+  border-radius: var(--r-md);
+}
+.about-img img { width: 100%; height: 100%; object-fit: cover; }
+.about-text .en-tag {
+  font-family: 'Cormorant Garamond', serif; font-size: 13px;
+  letter-spacing: 0.4em; color: var(--accent); margin-bottom: 18px;
+  font-weight: 500;
+}
+.about-role { font-size: 13px; color: var(--sub); letter-spacing: 0.15em; margin-bottom: 8px; }
+.about-text h3 {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 30px; font-weight: 700; margin-bottom: 8px;
+  color: var(--main); letter-spacing: 0.08em;
+}
+.about-name-en {
+  font-family: 'Cormorant Garamond', serif; font-size: 14px;
+  letter-spacing: 0.2em; color: var(--sub); margin-bottom: 28px;
+}
+.about-message {
+  background: #fff; padding: 32px 36px;
+  border-left: 4px solid var(--main); border-radius: 0 var(--r-md) var(--r-md) 0;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 16px; line-height: 2; color: var(--ink); margin-bottom: 24px;
+}
+.about-career {
+  font-size: 13px; color: var(--sub); line-height: 1.95;
+  background: #fff; padding: 20px 24px; border-radius: var(--r-md);
+}
+.about-career strong { color: var(--main); }
+
+/* ─── SERVICES ──────────────────────────── */
+.services { background: var(--bg); }
+.svc-tabs {
+  display: flex; justify-content: center; gap: 12px; margin-bottom: 40px;
+}
+.svc-tab {
+  padding: 10px 24px; background: #fff;
+  border: 1px solid var(--line); color: var(--ink-2);
+  font-size: 13px; font-weight: 700; letter-spacing: 0.1em;
+  border-radius: 50px; cursor: pointer; transition: all .2s;
+}
+.svc-tab.active { background: var(--main); color: #fff; border-color: var(--main); }
+
+.svc-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;
+}
+.svc-card {
+  background: #fff; padding: 32px 28px;
+  border: 1px solid var(--line); border-radius: var(--r-md);
+  display: flex; gap: 20px;
+  transition: all .3s;
+}
+.svc-card:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+.svc-card.premium { border-left: 4px solid var(--gold); }
+.svc-icon-wrap {
+  width: 56px; height: 56px; flex-shrink: 0;
+  background: var(--bg-2); color: var(--main);
+  border-radius: var(--r-sm);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Noto Serif JP', serif; font-size: 22px; font-weight: 700;
+}
+.svc-card.premium .svc-icon-wrap {
+  background: rgba(200,169,90,0.15); color: var(--gold);
+}
+.svc-card-body { flex: 1; }
+.svc-tag {
+  display: inline-block; padding: 3px 10px;
+  background: var(--bg-2); color: var(--main);
+  font-size: 10px; font-weight: 700; letter-spacing: 0.1em;
+  margin-bottom: 10px; border-radius: 50px;
+}
+.svc-tag.premium { background: rgba(200,169,90,0.15); color: var(--gold); }
+.svc-card h4 {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 17px; font-weight: 700; margin-bottom: 10px;
+  color: var(--main); letter-spacing: 0.04em;
+}
+.svc-card p {
+  font-size: 13px; color: var(--sub); line-height: 1.85; margin-bottom: 12px;
+}
+.svc-card .price {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 15px; font-weight: 700; color: var(--ink);
+  padding-top: 10px; border-top: 1px dashed var(--line);
+}
+.svc-card .price small { font-size: 11px; color: var(--sub); font-weight: 400; margin-left: 4px; }
+
+/* ─── FLOW ──────────────────────────────── */
+.flow { background: var(--bg-2); }
+.flow-grid {
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px;
+  max-width: 1200px; margin: 0 auto;
+}
+.flow-card {
+  background: #fff; padding: 32px 24px; text-align: center;
+  border-radius: var(--r-md); position: relative;
+}
+.flow-num {
+  width: 50px; height: 50px; border-radius: 50%;
+  background: var(--main); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Cormorant Garamond', serif; font-size: 18px;
+  font-weight: 600; margin: 0 auto 18px;
+}
+.flow-card h4 {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 15px; font-weight: 700; margin-bottom: 12px;
+  color: var(--main); letter-spacing: 0.05em;
+}
+.flow-card p { font-size: 12.5px; color: var(--sub); line-height: 1.85; }
+
+/* ─── VOICE ─────────────────────────────── */
+.voice { background: var(--bg); }
+.voice-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;
+}
+.voice-card {
+  background: var(--bg-2); padding: 36px 30px; border-radius: var(--r-md);
+}
+.voice-rating { color: var(--gold); font-size: 16px; letter-spacing: 0.2em; margin-bottom: 12px; }
+.voice-card h5 {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 16px; font-weight: 700; color: var(--main);
+  margin-bottom: 16px; letter-spacing: 0.05em;
+}
+.voice-text { font-size: 13.5px; color: var(--ink-2); line-height: 2; margin-bottom: 18px; }
+.voice-meta {
+  padding-top: 14px; border-top: 1px solid var(--line);
+  font-size: 12px; color: var(--sub); letter-spacing: 0.05em; margin-bottom: 10px;
+}
+.voice-meta strong { color: var(--ink-2); }
+.voice-note { font-size: 10.5px; color: var(--sub); letter-spacing: 0.05em; line-height: 1.6; }
+
+/* ─── HOURS TABLE ───────────────────────── */
+.hours-table {
+  max-width: 800px; margin: 40px auto 0;
+  background: #fff; border-radius: var(--r-md); overflow: hidden;
+  border: 1px solid var(--line);
+}
+.hours-table table { width: 100%; border-collapse: collapse; }
+.hours-table th {
+  background: var(--main); color: #fff;
+  padding: 14px; font-size: 13px; font-weight: 700;
+  letter-spacing: 0.05em; text-align: center;
+}
+.hours-table td {
+  padding: 14px; text-align: center; font-size: 14px;
+  border-bottom: 1px solid var(--line); border-right: 1px solid var(--line);
+  color: var(--ink-2);
+}
+.hours-table td:first-child {
+  background: var(--bg-2); font-weight: 700; color: var(--main);
+}
+.hours-table td:last-child { border-right: none; }
+.hours-table .closed { color: #c0392b; font-weight: 700; }
+.hours-table .open { color: var(--accent); font-weight: 700; font-size: 18px; }
+
+/* ─── FAQ ───────────────────────────────── */
+.faq { background: var(--bg-2); }
+.faq-list { max-width: 820px; margin: 0 auto; }
+.faq-item {
+  background: #fff; margin-bottom: 12px; border-radius: var(--r-md);
+  transition: border-color .2s; border: 1px solid var(--line);
+}
+.faq-item.open { border-color: var(--accent); }
+.faq-q {
+  width: 100%; background: none; border: none;
+  text-align: left; padding: 22px 60px 22px 28px;
+  font-family: 'Noto Serif JP', serif; font-size: 16px; font-weight: 700;
+  color: var(--main); cursor: pointer; position: relative;
+  letter-spacing: 0.05em; line-height: 1.6;
+  display: flex; gap: 14px;
+}
+.faq-q .q-mark { color: var(--accent); font-weight: 700; flex-shrink: 0; }
+.faq-q::after {
+  content: '+'; position: absolute; right: 24px; top: 22px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 24px; color: var(--accent); transition: transform .3s;
+}
+.faq-item.open .faq-q::after { content: '−'; }
+.faq-a {
+  max-height: 0; overflow: hidden;
+  transition: max-height .35s ease, padding .35s ease;
+  color: var(--ink-2); font-size: 14px; line-height: 1.95;
+  padding: 0 28px 0 56px;
+}
+.faq-item.open .faq-a { max-height: 360px; padding: 0 28px 24px 56px; }
+
+/* ─── ACCESS ────────────────────────────── */
+.access { background: var(--bg); }
+.access-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 40px;
+}
+.access-info {
+  background: var(--bg-2); padding: 44px; border-radius: var(--r-md);
+}
+.access-info h3 {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 22px; font-weight: 700; color: var(--main);
+  margin-bottom: 28px; padding-bottom: 18px;
+  border-bottom: 2px solid var(--accent); letter-spacing: 0.05em;
+}
+.access-info dl { display: grid; grid-template-columns: 100px 1fr; gap: 18px 22px; }
+.access-info dt {
+  font-size: 12px; color: var(--main); font-weight: 700;
+  letter-spacing: 0.1em; padding-top: 4px;
+}
+.access-info dd { font-size: 14px; color: var(--ink-2); line-height: 1.85; }
+.access-info dd strong { color: var(--main); font-weight: 700; }
+.access-map {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.45), rgba(255,255,255,0.45)),
+    url('https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=1000&q=85');
+  background-size: cover; background-position: center;
+  min-height: 460px; display: flex; align-items: center; justify-content: center;
+  border-radius: var(--r-md);
+}
+.access-pin {
+  background: #fff; padding: 22px 32px; border-radius: var(--r-md);
+  border: 2px solid var(--main); text-align: center;
+  box-shadow: var(--shadow-md);
+}
+.access-pin .icon {
+  width: 36px; height: 36px; margin: 0 auto 10px;
+  background: var(--main); color: #fff; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; font-size: 16px;
+}
+.access-pin .name {
+  font-family: 'Noto Serif JP', serif; font-size: 15px;
+  font-weight: 700; color: var(--main);
+}
+
+/* ─── CONTACT ───────────────────────────── */
+.contact { background: var(--bg-2); }
+.contact-grid {
+  display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px;
+  max-width: 1100px; margin: 0 auto;
+}
+.contact-form-wrap {
+  background: #fff; padding: 50px; border-radius: var(--r-md);
+}
+.contact-form-wrap h3 {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 22px; font-weight: 700; color: var(--main);
+  margin-bottom: 8px; letter-spacing: 0.05em;
+}
+.contact-form-wrap .desc {
+  font-size: 13px; color: var(--sub); margin-bottom: 32px; line-height: 1.85;
+}
+.form-row { margin-bottom: 22px; }
+.form-row label {
+  display: block; font-size: 12px; color: var(--main);
+  font-weight: 700; letter-spacing: 0.08em; margin-bottom: 8px;
+}
+.form-row label .req {
+  display: inline-block; margin-left: 8px; padding: 2px 8px;
+  background: var(--accent); color: #fff; font-size: 9px;
+  letter-spacing: 0.1em; font-weight: 700; border-radius: 50px;
+}
+.form-row input, .form-row textarea, .form-row select {
+  width: 100%; padding: 14px 16px;
+  font-size: 14px; font-family: inherit;
+  border: 1px solid var(--line); background: var(--bg-2);
+  color: var(--ink); border-radius: var(--r-sm);
+}
+.form-row input:focus, .form-row textarea:focus, .form-row select:focus {
+  outline: none; border-color: var(--accent); background: #fff;
+}
+.form-row textarea { resize: vertical; min-height: 120px; }
+.form-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.submit-wrap { margin-top: 32px; }
+.submit-btn {
+  width: 100%; padding: 18px;
+  background: var(--main); color: #fff; border: none;
+  font-weight: 700; font-size: 15px; letter-spacing: 0.2em;
+  cursor: pointer; transition: background .25s; border-radius: var(--r-sm);
+}
+.submit-btn:hover { background: var(--main-dark); }
+
+.contact-side { display: flex; flex-direction: column; gap: 16px; }
+.contact-card { padding: 32px 28px; border-radius: var(--r-md); }
+.contact-card.tel { background: var(--main); color: #fff; }
+.contact-card .label {
+  font-family: 'Cormorant Garamond', serif; font-size: 13px;
+  letter-spacing: 0.35em; color: var(--gold); margin-bottom: 10px;
+}
+.contact-card h4 {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 17px; font-weight: 700; margin-bottom: 14px;
+  letter-spacing: 0.05em;
+}
+.contact-card .tel-large {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 28px; font-weight: 700; letter-spacing: 0.05em;
+  margin-bottom: 8px; display: block; color: #fff;
+}
+.contact-card .hours { font-size: 12px; opacity: 0.85; letter-spacing: 0.05em; }
+.contact-card.web {
+  background: #fff; color: var(--ink); border: 1px solid var(--accent);
+}
+.contact-card.web .label { color: var(--accent); }
+.contact-card.web .desc { font-size: 13px; color: var(--sub); line-height: 1.85; }
+
+/* ─── FOOTER ──────────────────────────── */
+footer { background: var(--main-dark); color: #b8c5d3; padding: 70px 24px 30px; }
+.footer-grid {
+  max-width: 1200px; margin: 0 auto;
+  display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 48px;
+  padding-bottom: 40px; border-bottom: 1px solid #1f3a5e;
+}
+footer .footer-logo {
+  display: flex; align-items: center; gap: 14px; margin-bottom: 18px;
+}
+footer .footer-logo .mark {
+  width: 44px; height: 44px; background: var(--accent);
+  border-radius: var(--r-sm);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Noto Serif JP', serif; font-size: 20px;
+  font-weight: 700; color: #fff;
+}
+footer .footer-logo .name {
+  font-family: 'Noto Serif JP', serif;
+  color: #fff; font-size: 16px; font-weight: 700;
+  letter-spacing: 0.04em; line-height: 1.4;
+}
+footer .footer-about { font-size: 13px; line-height: 1.95; color: #8fa3b8; }
+footer h5 {
+  color: var(--gold);
+  font-size: 12px; letter-spacing: 0.2em; font-weight: 700;
+  margin-bottom: 20px;
+}
+footer ul { list-style: none; }
+footer ul li { margin-bottom: 10px; font-size: 13px; }
+footer ul a { color: #8fa3b8; transition: color .2s; }
+footer ul a:hover { color: var(--gold); }
+.footer-bottom {
+  max-width: 1200px; margin: 0 auto; padding-top: 24px;
+  display: flex; justify-content: space-between;
+  font-size: 11px; letter-spacing: 0.1em; color: #6b7d8d;
+}
+.footer-bottom a { color: #6b7d8d; margin-left: 20px; }
+
+/* ─── RESPONSIVE ───────────────────────── */
+@media (max-width: 960px) {
+  .nav ul, .nav-cta .btn-tel-sm { display: none; }
+  .nav ul.open { display: flex; position: absolute; top: 100%; left: 0; right: 0;
+    background: #fff; flex-direction: column; padding: 24px;
+    border-bottom: 1px solid var(--line); gap: 16px; }
+  .nav-toggle { display: block; }
+  section { padding: 70px 20px; }
+  .hero { padding: 50px 20px 70px; }
+  .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+  .hero-points { grid-template-columns: repeat(2, 1fr); }
+  .concern-grid { grid-template-columns: repeat(2, 1fr); }
+  .why-grid { grid-template-columns: 1fr; gap: 16px; }
+  .about-grid { grid-template-columns: 1fr; gap: 40px; }
+  .about-img-wrap::before { display: none; }
+  .svc-grid { grid-template-columns: 1fr; }
+  .svc-tabs { flex-wrap: wrap; }
+  .flow-grid { grid-template-columns: 1fr; }
+  .voice-grid { grid-template-columns: 1fr; }
+  .hours-table th, .hours-table td { padding: 10px 6px; font-size: 12px; }
+  .access-grid { grid-template-columns: 1fr; }
+  .access-info { padding: 28px; }
+  .access-info dl { grid-template-columns: 80px 1fr; gap: 14px 14px; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .contact-form-wrap { padding: 28px; }
+  .form-cols { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
+}
+@media (max-width: 520px) {
+  .concern-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  📞 ご予約・お問い合わせ <strong>075-XXX-XXXX</strong><small>（平日9:00-18:30 / 土曜9:00-13:00）</small>
+</div>
+
+<header>
+  <div class="nav">
+    <div class="logo">
+      <div class="logo-mark">歯</div>
+      <div class="logo-text">
+        <div class="name">京都ホワイト歯科クリニック</div>
+        <div class="sub">KYOTO WHITE DENTAL CLINIC</div>
+      </div>
+    </div>
+    <ul id="navMenu">
+      <li><a href="#why">特徴</a></li>
+      <li><a href="#about">院長紹介</a></li>
+      <li><a href="#services">診療メニュー</a></li>
+      <li><a href="#flow">受診の流れ</a></li>
+      <li><a href="#access">アクセス</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="tel:075-XXX-XXXX" class="btn-tel-sm">📞 075-XXX-XXXX</a>
+      <a href="#contact" class="btn-contact-sm">Web予約</a>
+    </div>
+    <button class="nav-toggle" onclick="document.getElementById('navMenu').classList.toggle('open')">≡</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid">
+    <div>
+      <div class="hero-eyebrow">京都市内・駅から徒歩3分・土曜診療</div>
+      <p class="hero-en">Your Smile, Our Pride.</p>
+      <h1>
+        歯医者を、もっと<span class="accent">身近</span>に。<br>もっと<span class="accent">安心</span>に。
+      </h1>
+      <p class="hero-lead">
+        完全個室・痛みに配慮した診療・土曜診療対応。<br>
+        一般歯科から審美・矯正・インプラントまで、<br>
+        お口の健康をトータルでサポートします。
+      </p>
+      <div class="hero-points">
+        <div class="hero-point"><div class="icon">個</div><div class="label">完全個室</div></div>
+        <div class="hero-point"><div class="icon">無</div><div class="label">痛み配慮</div></div>
+        <div class="hero-point"><div class="icon">土</div><div class="label">土曜診療</div></div>
+        <div class="hero-point"><div class="icon">K</div><div class="label">キッズOK</div></div>
+      </div>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">Web予約（24時間受付） →</a>
+        <a href="tel:075-XXX-XXXX" class="btn-tel">📞 電話で問い合わせ</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-visual-card">
+        <div class="hero-visual-tag">FIRST VISIT</div>
+        <h3>はじめての方も<br>安心してご来院ください</h3>
+        <ul class="hero-visual-list">
+          <li>初診はカウンセリング込み60〜90分</li>
+          <li>表面麻酔＋極細針で痛みに配慮</li>
+          <li>すべて完全個室、プライバシー保護</li>
+          <li>お子様連れもキッズスペースで安心</li>
+          <li>クレジットカード・QR決済対応</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONCERN -->
+<section class="concern">
+  <div class="section-head reveal">
+    <div class="en">YOUR CONCERN</div>
+    <h2>こんな<span class="accent">お悩み</span>、ありませんか？</h2>
+  </div>
+  <div class="concern-grid reveal">
+    <div class="concern-card">
+      <div class="concern-icon">!</div>
+      <h4>むし歯が痛くて、<br>でも歯医者が怖い</h4>
+      <p>子どもの頃のトラウマで、なかなか足が向かない方へ</p>
+    </div>
+    <div class="concern-card">
+      <div class="concern-icon">?</div>
+      <h4>口臭が気になるが、<br>原因がわからない</h4>
+      <p>歯周病・歯石・むし歯など原因は様々。一度ご相談を</p>
+    </div>
+    <div class="concern-card">
+      <div class="concern-icon">😊</div>
+      <h4>歯並びが気になって、<br>思い切り笑えない</h4>
+      <p>大人の矯正も増えています。マウスピース矯正もご相談ください</p>
+    </div>
+    <div class="concern-card">
+      <div class="concern-icon">☕</div>
+      <h4>コーヒー・紅茶で<br>歯の黄ばみが目立つ</h4>
+      <p>ホワイトニングで明るい印象の歯へ</p>
+    </div>
+    <div class="concern-card">
+      <div class="concern-icon">💉</div>
+      <h4>注射や器具の音が<br>とにかく苦手</h4>
+      <p>表面麻酔・極細針・声かけで、できる限り配慮します</p>
+    </div>
+  </div>
+  <p class="concern-tail reveal">— 京都ホワイト歯科は、そのお悩みに<span class="accent">丁寧に</span>向き合います。</p>
+</section>
+
+<!-- WHY -->
+<section id="why" class="why">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="en">WHY CHOSEN</div>
+      <h2>選ばれる<span class="accent">4つの理由</span>。</h2>
+    </div>
+    <div class="why-grid reveal">
+      <div class="why-card">
+        <div class="why-num">REASON 01</div>
+        <div class="why-icon">個</div>
+        <h3>完全個室で、<br>周囲を気にせず集中</h3>
+        <p>すべての診療室は完全個室。他の患者さんの声や視線が気になる方も、ゆったり落ち着いた空間で治療を受けていただけます。</p>
+      </div>
+      <div class="why-card">
+        <div class="why-num">REASON 02</div>
+        <div class="why-icon">配</div>
+        <h3>痛みに最大限<br>配慮した治療</h3>
+        <p>表面麻酔を使った後、極細の注射針でゆっくり麻酔液を注入。一つひとつの処置を丁寧に行うことで「歯医者は痛い」イメージを変えます。</p>
+      </div>
+      <div class="why-card">
+        <div class="why-num">REASON 03</div>
+        <div class="why-icon">駅</div>
+        <h3>土曜診療・駅チカで<br>通いやすい</h3>
+        <p>平日のお仕事でなかなか来院できない方のために、土曜日も診療しています。駅から徒歩3分のアクセスで、お仕事帰りや休日にも。</p>
+      </div>
+      <div class="why-card">
+        <div class="why-num">REASON 04</div>
+        <div class="why-icon">全</div>
+        <h3>保険から審美まで<br>一貫対応</h3>
+        <p>一般歯科・予防から、ホワイトニング・マウスピース矯正・インプラントまで、お口の健康をトータルでサポートします。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-wrap reveal">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=600&q=85" alt="院長">
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <div class="en-tag">— DIRECTOR</div>
+        <div class="about-role">院長・歯学博士</div>
+        <h3>白井 慎一郎</h3>
+        <div class="about-name-en">SHINICHIRO SHIRAI, D.D.S., Ph.D.</div>
+        <div class="about-message">
+          「歯科治療を怖いと感じている方に、安心してかかれるクリニックをつくりたい」という思いでこの医院を開業しました。お口の健康は全身の健康につながります。治療だけでなく、日々のケアの大切さも一緒に考えていきましょう。患者さん一人ひとりに向き合い、丁寧な説明を心がけています。
+        </div>
+        <div class="about-career">
+          <strong>略歴：</strong>京都大学歯学部卒業 ／ 同大学院歯学研究科修了（歯学博士） ／ 京都大学附属病院勤務 ／ 2018年 京都ホワイト歯科クリニック開業
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="en">SERVICES</div>
+      <h2>診療<span class="accent">メニュー</span>。</h2>
+      <p class="lead">保険診療と自費診療を明確に分けてご案内しています。<br>詳しい費用や治療内容は、カウンセリング時にご説明いたします。</p>
+    </div>
+    <div class="svc-grid reveal">
+      <div class="svc-card">
+        <div class="svc-icon-wrap">一</div>
+        <div class="svc-card-body">
+          <span class="svc-tag">保険適用</span>
+          <h4>一般歯科</h4>
+          <p>むし歯・歯周病・抜歯など、基本的な歯科診療を保険適用で対応します。</p>
+          <div class="price">¥1,000〜¥3,000 <small>（初診料・3割負担）</small></div>
+        </div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon-wrap">予</div>
+        <div class="svc-card-body">
+          <span class="svc-tag">保険／自費</span>
+          <h4>予防歯科・クリーニング</h4>
+          <p>歯石除去・PMTC・フッ素塗布など。定期的なメンテナンスでお口の健康を維持。</p>
+          <div class="price">保険 ¥1,000〜 ／ 自費 ¥5,000〜¥15,000</div>
+        </div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon-wrap">小</div>
+        <div class="svc-card-body">
+          <span class="svc-tag">保険適用</span>
+          <h4>小児歯科</h4>
+          <p>お子さまのむし歯予防・治療。0〜15歳は自治体補助が適用される場合があります。</p>
+          <div class="price">3割負担（自治体補助あり）</div>
+        </div>
+      </div>
+      <div class="svc-card premium">
+        <div class="svc-icon-wrap">審</div>
+        <div class="svc-card-body">
+          <span class="svc-tag premium">自費診療</span>
+          <h4>審美歯科（セラミック）</h4>
+          <p>金属を使わないセラミックの被せ物。自然な見た目と耐久性を両立します。</p>
+          <div class="price">¥40,000〜¥150,000 <small>／本（税込）</small></div>
+        </div>
+      </div>
+      <div class="svc-card premium">
+        <div class="svc-icon-wrap">白</div>
+        <div class="svc-card-body">
+          <span class="svc-tag premium">自費診療</span>
+          <h4>オフィスホワイトニング</h4>
+          <p>院内で行う本格的なホワイトニング。短期間で明るい印象の歯へ導きます。</p>
+          <div class="price">¥20,000〜¥50,000 <small>（効果には個人差あり）</small></div>
+        </div>
+      </div>
+      <div class="svc-card premium">
+        <div class="svc-icon-wrap">H</div>
+        <div class="svc-card-body">
+          <span class="svc-tag premium">自費診療</span>
+          <h4>ホームホワイトニング</h4>
+          <p>マウスピースで自宅で行うホワイトニング。ご自身のペースで続けられます。</p>
+          <div class="price">¥20,000〜¥40,000 <small>（効果には個人差あり）</small></div>
+        </div>
+      </div>
+      <div class="svc-card premium">
+        <div class="svc-icon-wrap">矯</div>
+        <div class="svc-card-body">
+          <span class="svc-tag premium">自費診療</span>
+          <h4>ワイヤー矯正</h4>
+          <p>従来の表側ワイヤー矯正。確実性が高く、幅広い症例に対応します。</p>
+          <div class="price">¥600,000〜¥1,300,000 <small>（全体・お口の状態により異なります）</small></div>
+        </div>
+      </div>
+      <div class="svc-card premium">
+        <div class="svc-icon-wrap">M</div>
+        <div class="svc-card-body">
+          <span class="svc-tag premium">自費診療</span>
+          <h4>マウスピース矯正</h4>
+          <p>透明で目立たないマウスピース矯正。お仕事中も気にならず続けられます。</p>
+          <div class="price">¥900,000〜¥1,200,000 <small>（適応症例に限ります）</small></div>
+        </div>
+      </div>
+      <div class="svc-card premium">
+        <div class="svc-icon-wrap">I</div>
+        <div class="svc-card-body">
+          <span class="svc-tag premium">自費診療</span>
+          <h4>インプラント</h4>
+          <p>失った歯を補う治療。外科手術を伴うため、詳細はカウンセリングで丁寧にご説明します。</p>
+          <div class="price">¥300,000〜¥500,000 <small>／本（税込）</small></div>
+        </div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon-wrap">入</div>
+        <div class="svc-card-body">
+          <span class="svc-tag">保険／自費</span>
+          <h4>入れ歯（義歯）</h4>
+          <p>保険適用の入れ歯から、見た目・装着感に優れた自費の入れ歯までご相談可能。</p>
+          <div class="price">保険 数千円〜 ／ 自費 ¥100,000〜¥500,000</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLOW -->
+<section id="flow" class="flow">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="en">FLOW</div>
+      <h2>受診の<span class="accent">流れ</span>。</h2>
+      <p class="lead">はじめての方は問診・検査・ご説明まで含めて60〜90分が目安です。</p>
+    </div>
+    <div class="flow-grid reveal">
+      <div class="flow-card">
+        <div class="flow-num">01</div>
+        <h4>ご予約</h4>
+        <p>Web（24時間）・電話・LINEで受付。初診の方もお気軽に。</p>
+      </div>
+      <div class="flow-card">
+        <div class="flow-num">02</div>
+        <h4>問診票記入</h4>
+        <p>来院後、お身体・お口のお悩みをお聞かせください。</p>
+      </div>
+      <div class="flow-card">
+        <div class="flow-num">03</div>
+        <h4>口腔内検査</h4>
+        <p>デジタルX線・口腔内カメラで現在の状態を丁寧に確認。</p>
+      </div>
+      <div class="flow-card">
+        <div class="flow-num">04</div>
+        <h4>検査結果ご説明</h4>
+        <p>わかりやすい言葉でご説明。納得いただいてから治療を進めます。</p>
+      </div>
+      <div class="flow-card">
+        <div class="flow-num">05</div>
+        <h4>処置・次回ご予約</h4>
+        <p>ご同意いただいた内容で処置。継続的なケアもご案内します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VOICE -->
+<section class="voice">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="en">PATIENT VOICE</div>
+      <h2>患者さまの<span class="accent">声</span>。</h2>
+    </div>
+    <div class="voice-grid">
+      <div class="voice-card reveal">
+        <div class="voice-rating">★★★★★</div>
+        <h5>「歯の写真が撮れるように」</h5>
+        <p class="voice-text">以前は歯の黄ばみが気になって、写真を撮るときも口元を隠していました。ホームホワイトニングを試したところ、少しずつ明るくなっていくのが実感でき、鏡を見るのが楽しみに。スタッフの方の説明もわかりやすく、安心して続けられています。</p>
+        <div class="voice-meta"><strong>40代女性</strong> ／ ホワイトニング</div>
+        <p class="voice-note">※ 個人の感想です。治療効果には個人差があります。</p>
+      </div>
+      <div class="voice-card reveal">
+        <div class="voice-rating">★★★★★</div>
+        <h5>「平日忙しくても続けられた」</h5>
+        <p class="voice-text">仕事中に装置が目立たないか心配でしたが、透明なマウスピースなので会議中でも気になりませんでした。通院頻度が少なく、平日忙しい自分でも無理なく続けられました。経過を丁寧に説明してもらえるので、治療の見通しが持てて安心。</p>
+        <div class="voice-meta"><strong>35歳男性</strong> ／ マウスピース矯正</div>
+        <p class="voice-note">※ 個人の感想です。治療効果・期間には個人差があります。</p>
+      </div>
+      <div class="voice-card reveal">
+        <div class="voice-rating">★★★★★</div>
+        <h5>「子どもが歯医者を怖がらない」</h5>
+        <p class="voice-text">子どもが歯医者を怖がらないか心配でしたが、キッズスペースがあって待ち時間も楽しそう。先生もスタッフの方もお子さんの扱いに慣れていて、泣かずに座っていてくれました。親の定期検診と一緒に来られるので助かっています。</p>
+        <div class="voice-meta"><strong>5歳の子のママ（30代）</strong> ／ 小児歯科＋定期検診</div>
+        <p class="voice-note">※ 個人の感想です。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="en">FAQ</div>
+      <h2>よくある<span class="accent">ご質問</span>。</h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span class="q-mark">Q.</span>保険は使えますか？</button>
+        <div class="faq-a">はい、保険診療を行っております。むし歯の治療・歯石除去・抜歯・入れ歯（保険適用素材）など多くの処置が保険の対象となります。自由診療（ホワイトニング・矯正・インプラント・セラミック等）は保険適用外となりますので、詳しくはスタッフにお尋ねください。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span class="q-mark">Q.</span>予約なしでも来院できますか？</button>
+        <div class="faq-a">緊急の場合はご来院の上、スタッフにお声がけください。ただし、予約制を基本としているため、待ち時間が長くなる場合がございます。できるだけウェブ予約またはお電話でのご予約をお願いしています。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span class="q-mark">Q.</span>治療は痛くないですか？</button>
+        <div class="faq-a">麻酔が必要な処置では、まず表面麻酔を使用し、極細の針でゆっくりと麻酔液を注入します。「注射が怖い」という方も多くいらっしゃいますので、処置の前にご不安をお聞かせいただければ、できる限り対応いたします。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span class="q-mark">Q.</span>子どもも診ていただけますか？</button>
+        <div class="faq-a">はい、お子さまの歯科診療にも対応しています。キッズスペースも設けておりますので、保護者の方の受診中もお待ちいただけます。初めてのお子さまも、スタッフが楽しく診療に慣れていただけるよう工夫しています。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span class="q-mark">Q.</span>1回の治療にどれくらい時間がかかりますか？</button>
+        <div class="faq-a">初診では問診・検査・ご説明を含め60〜90分程度かかる場合があります。2回目以降は処置内容によって異なりますが、30〜60分程度が目安です。ご予約時にご都合をお伝えいただければ、時間の調整をいたします。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span class="q-mark">Q.</span>支払い方法は何が使えますか？</button>
+        <div class="faq-a">現金・主要クレジットカード（VISA・Mastercard・JCB・AMEX）・QR決済に対応しています。自由診療については分割払いについてもご相談ください。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span class="q-mark">Q.</span>矯正やインプラントはどれくらいの期間かかりますか？</button>
+        <div class="faq-a">お口の状態によって大きく異なります。マウスピース矯正は軽度の場合で6ヶ月〜、全体矯正では1〜2年程度が目安です。インプラントは手術から最終的な被せ物の装着まで3〜6ヶ月程度が一般的です。詳しくはカウンセリングにてご確認ください。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACCESS -->
+<section id="access" class="access">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="en">ACCESS</div>
+      <h2>診療時間・<span class="accent">アクセス</span>。</h2>
+    </div>
+    <div class="hours-table reveal">
+      <table>
+        <thead>
+          <tr><th>診療時間</th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>土</th><th>日・祝</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>09:00 - 13:00</td>
+            <td class="open">●</td><td class="open">●</td><td class="open">●</td><td class="open">●</td><td class="open">●</td><td class="open">●</td><td class="closed">−</td>
+          </tr>
+          <tr>
+            <td>14:30 - 18:30</td>
+            <td class="open">●</td><td class="open">●</td><td class="closed">−</td><td class="open">●</td><td class="open">●</td><td class="open">●</td><td class="closed">−</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="access-grid reveal" style="margin-top: 40px;">
+      <div class="access-info">
+        <h3>クリニック情報</h3>
+        <dl>
+          <dt>名称</dt><dd><strong>京都ホワイト歯科クリニック</strong></dd>
+          <dt>住所</dt><dd>〒XXX-XXXX<br>京都府京都市XXX区XXX町X-X-X<br>XXXビル 1F</dd>
+          <dt>電話</dt><dd><strong>075-XXX-XXXX</strong></dd>
+          <dt>休診日</dt><dd>水曜午後・日曜・祝日</dd>
+          <dt>アクセス</dt><dd>地下鉄烏丸線「○○駅」徒歩3分<br>駐車場：提携コインパーキングあり</dd>
+        </dl>
+      </div>
+      <div class="access-map">
+        <div class="access-pin">
+          <div class="icon">📍</div>
+          <div class="name">京都ホワイト歯科クリニック</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="en">RESERVATION</div>
+      <h2>ご予約・<span class="accent">お問い合わせ</span>。</h2>
+      <p class="lead">Web予約は24時間受付。<br>2営業日以内にスタッフよりご連絡いたします。</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-form-wrap reveal">
+        <h3>Web予約フォーム</h3>
+        <p class="desc">下記フォームより、ご希望をお送りください。<br>2営業日以内にスタッフよりご連絡いたします。</p>
+        <form onsubmit="event.preventDefault(); alert('ご予約リクエストを受け付けました。'); this.reset();">
+          <div class="form-cols">
+            <div class="form-row">
+              <label>お名前<span class="req">必須</span></label>
+              <input type="text" required placeholder="山田 太郎">
+            </div>
+            <div class="form-row">
+              <label>電話番号<span class="req">必須</span></label>
+              <input type="tel" required placeholder="090-1234-5678">
+            </div>
+          </div>
+          <div class="form-row">
+            <label>メールアドレス<span class="req">必須</span></label>
+            <input type="email" required placeholder="example@mail.com">
+          </div>
+          <div class="form-cols">
+            <div class="form-row">
+              <label>ご希望診療</label>
+              <select>
+                <option>一般歯科・むし歯</option>
+                <option>定期検診・クリーニング</option>
+                <option>小児歯科</option>
+                <option>ホワイトニング</option>
+                <option>矯正相談</option>
+                <option>インプラント相談</option>
+                <option>その他・相談</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label>ご希望日時</label>
+              <input type="text" placeholder="例：7/3（水）14:30頃">
+            </div>
+          </div>
+          <div class="form-row">
+            <label>ご相談内容</label>
+            <textarea placeholder="お悩み・ご質問をお書きください（任意）"></textarea>
+          </div>
+          <div class="submit-wrap">
+            <button type="submit" class="submit-btn">予約を送信する</button>
+          </div>
+        </form>
+      </div>
+      <div class="contact-side reveal">
+        <div class="contact-card tel">
+          <div class="label">— PHONE —</div>
+          <h4>お電話でのご予約</h4>
+          <a href="tel:075-XXX-XXXX" class="tel-large">075-XXX-XXXX</a>
+          <div class="hours">平日 9:00-18:30<br>土曜 9:00-13:00</div>
+        </div>
+        <div class="contact-card web">
+          <div class="label">— ONLINE —</div>
+          <h4>24時間Web予約</h4>
+          <p class="desc">深夜・休日でもいつでもご予約いただけます。お急ぎの場合はお電話を。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">
+        <div class="mark">歯</div>
+        <div class="name">京都ホワイト<br>歯科クリニック</div>
+      </div>
+      <p class="footer-about">京都市・駅チカの完全個室歯科。<br>痛みに配慮した診療と、患者さま一人ひとりへの<br>丁寧な説明を大切にしています。</p>
+    </div>
+    <div>
+      <h5>MENU</h5>
+      <ul>
+        <li><a href="#services">一般歯科</a></li>
+        <li><a href="#services">予防歯科</a></li>
+        <li><a href="#services">ホワイトニング</a></li>
+        <li><a href="#services">矯正歯科</a></li>
+        <li><a href="#services">インプラント</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>INFO</h5>
+      <ul>
+        <li><a href="#why">特徴</a></li>
+        <li><a href="#about">院長紹介</a></li>
+        <li><a href="#flow">受診の流れ</a></li>
+        <li><a href="#access">アクセス</a></li>
+        <li><a href="#contact">Web予約</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>CONTACT</h5>
+      <ul style="color:#8fa3b8;">
+        <li>📞 075-XXX-XXXX</li>
+        <li>平日 9:00-18:30</li>
+        <li>土曜 9:00-13:00</li>
+        <li>水曜午後・日祝休</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2026 京都ホワイト歯科クリニック ALL RIGHTS RESERVED.</div>
+    <div>
+      <a href="#">プライバシーポリシー</a>
+      <a href="#">医療広告ガイドライン</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+document.querySelectorAll('#navMenu a').forEach(a => a.addEventListener('click', () => {
+  document.getElementById('navMenu').classList.remove('open');
+}));
+</script>
+
+</body>
+</html>
